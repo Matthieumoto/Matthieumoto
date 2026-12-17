@@ -35,7 +35,7 @@
   <img src="https://img.shields.io/badge/Google_Cloud-Introduction_to_Generative_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud : Introduction to Generative AI" />
 </p>
 
-- ✅ **Introduction to Generative AI** · Google Cloud (2026) : comprendre ce qu'est l'IA générative, comment fonctionnent les grands modèles de langage et comment les utiliser.
+- **Introduction to Generative AI** · Google Cloud (2026) : comprendre ce qu'est l'IA générative, comment fonctionnent les grands modèles de langage et comment les utiliser.
 
 ## Stats GitHub
 
