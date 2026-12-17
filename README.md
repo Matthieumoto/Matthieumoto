@@ -45,7 +45,7 @@
 ## Stats GitHub
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Matthieumoto&show_icons=true&hide_border=true&theme=transparent&locale=fr" alt="Stats GitHub" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Matthieumoto&show_icons=true&hide_border=true&theme=transparent&locale=en&count_private=true&hide=issues,contribs&custom_title=Mes%20stats%20GitHub" alt="Stats GitHub" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matthieumoto&layout=compact&hide_border=true&theme=transparent&locale=fr" alt="Langages principaux" />
 </p>
 
