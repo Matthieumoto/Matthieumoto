@@ -11,15 +11,12 @@
 **Back-end & outils**
 <p><img src="https://skillicons.dev/icons?i=php,symfony,mysql,docker,linux,git,github,vscode" alt="Back-end et outils" /></p>
 
-**Design & motion**
-<p><img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr" alt="Design et motion" /></p>
-
 **IA**
 <p><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code" /></p>
 
 ## En ce moment
 
-- Je développe avec @Titoox
+- Je développe avec [@Titoox](https://github.com/Titoox)
 - J'apprends la sécurité
 - J'utilise **Claude** et **Claude Code** au quotidien pour coder, automatiser et gagner du temps.
 
