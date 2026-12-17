@@ -33,10 +33,12 @@
 <p>
   <img src="https://img.shields.io/badge/Google_Cloud-Introduction_to_Generative_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud : Introduction to Generative AI" />
   <img src="https://img.shields.io/badge/OpenAI-Fondations_d'IA-412991?style=for-the-badge" alt="OpenAI : Fondations d'IA" />
+  <img src="https://img.shields.io/badge/Claude_Academy-Claude_101-BF8160?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Academy : Claude 101" />
 </p>
 
 - **Introduction to Generative AI** · Google Cloud (2026) : comprendre ce qu'est l'IA générative, comment fonctionnent les grands modèles de langage et comment les utiliser.
 - **Fondations d'IA** · OpenAI (2026) : les bases de l'intelligence artificielle, du machine learning et de l'IA générative.
+- **Claude 101** · Claude Academy, Anthropic (2026) : bien utiliser Claude au quotidien pour travailler, écrire et coder.
 
 ## Stats GitHub
 
