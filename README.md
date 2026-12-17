@@ -7,7 +7,7 @@
 ## Technos
 
 **Front-end**
-<p><img src="https://skillicons.dev/icons?i=html,css,js,tailwind" alt="Front-end" /></p>
+<p><img src="https://skillicons.dev/icons?i=html,css,sass,js" alt="Front-end" /></p>
 
 **Back-end & outils**
 <p><img src="https://skillicons.dev/icons?i=php,symfony,mysql,docker,linux,git,github,vscode" alt="Back-end et outils" /></p>
