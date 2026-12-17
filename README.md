@@ -9,7 +9,7 @@
 <p><img src="https://skillicons.dev/icons?i=html,css,js,tailwind" alt="Front-end" /></p>
 
 **Back-end & outils**
-<p><img src="https://skillicons.dev/icons?i=php,symfony,docker,linux,git,github,vscode" alt="Back-end et outils" /></p>
+<p><img src="https://skillicons.dev/icons?i=php,symfony,mysql,docker,linux,git,github,vscode" alt="Back-end et outils" /></p>
 
 **Design & motion**
 <p><img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr" alt="Design et motion" /></p>
