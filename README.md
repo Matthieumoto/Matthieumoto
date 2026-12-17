@@ -1,6 +1,6 @@
 # Salut, moi c'est Matthieu !
 
-**Développement web**. Étudiant en 2ème année de BUT MMI à l'IUT de Troyes.
+**Développeur web, passionné d'IA**. Étudiant en 2ème année de BUT MMI à l'IUT de Troyes.
 
 Troyes · BUT Métiers du Multimédia et de l'Internet
 
@@ -21,7 +21,7 @@ Troyes · BUT Métiers du Multimédia et de l'Internet
 
 ## En ce moment
 
-- Je développe
+- Je développe des sites web en PHP et Symfony, du site associatif au site vitrine professionnel.
 - J'utilise **Claude** et **Claude Code** au quotidien pour coder, automatiser et gagner du temps.
 
 ## Projets mis en avant
