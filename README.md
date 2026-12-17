@@ -1,7 +1,6 @@
 # Salut, moi c'est Matthieu !
 
-**Développement web & motion design**. Étudiant en 2ème année de BUT MMI à l'IUT de Troyes, j'aime construire des sites solides côté code et leur donner du mouvement côté visuel.
-
+**Développement web & motion design**. Étudiant en 2ème année de BUT MMI à l'IUT de Troyes,
 📍 Troyes · 🎓 BUT Métiers du Multimédia et de l'Internet
 
 ## Technos
@@ -20,18 +19,15 @@
 
 ## En ce moment
 
-- 🛠️ Je développe le **site du BDE MMI Troyes** avec Titouan (Symfony, hébergé sur VPS).
-- 🧩 J'apprends la sécurité Symfony : authentification, rôles, back-office.
-- 🤖 J'utilise **Claude** et **Claude Code** au quotidien pour coder, automatiser et gagner du temps.
-- 🎬 Je fais des vidéos **motion design** (formats verticaux Reels / TikTok).
+- Je développe avec @Titoox
+- J'apprends la sécurité
+- J'utilise **Claude** et **Claude Code** au quotidien pour coder, automatiser et gagner du temps.
 
 ## Projets mis en avant
 
 | Projet | Description | Stack |
 |---|---|---|
 | [**Site du BDE MMI Troyes**](https://github.com/Matthieumoto/bde-mmi-troyes) | Site officiel du bureau des étudiants MMI : événements, présentation de l'équipe, administration du contenu. Fait à deux avec Titouan | Symfony, Twig, MariaDB, Docker |
-| **Site vitrine Alfred** *(projet de cours, privé)* | Site vitrine e-commerce : catalogue, inscription / connexion, mot de passe oublié par mail, panier et rôles | Symfony 7, Doctrine, Twig, AssetMapper |
-| **Motion design** | Vidéos courtes animées en 9:16, texte cinétique et voix off | After Effects, Premiere Pro |
 
 ## Stats GitHub
 
@@ -42,5 +38,7 @@
 
 ## Contact
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/matthieu-kremer-623075390/)
-- 🐙 [github.com/Matthieumoto](https://github.com/Matthieumoto)
+- [LinkedIn](https://www.linkedin.com/in/matthieu-kremer-623075390/)
+- [Instagram](https://www.instagram.com/matthieu_moto/)
+- [Youtube](https://www.youtube.com/@mk_drone_photo)
+- [github.com/Matthieumoto](https://github.com/Matthieumoto)
