@@ -1,4 +1,4 @@
-# Salut, moi c'est Matt 👋
+# Salut, moi c'est Matthieu !
 
 **Développement web & motion design**. Étudiant en 2ème année de BUT MMI à l'IUT de Troyes, j'aime construire des sites solides côté code et leur donner du mouvement côté visuel.
 
