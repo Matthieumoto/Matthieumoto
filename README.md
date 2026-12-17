@@ -41,4 +41,4 @@
 - [LinkedIn](https://www.linkedin.com/in/matthieu-kremer-623075390/)
 - [Instagram](https://www.instagram.com/matthieu_moto/)
 - [Youtube](https://www.youtube.com/@mk_drone_photo)
-- [github.com/Matthieumoto](https://github.com/Matthieumoto)
+- [Github](https://github.com/Matthieumoto)
