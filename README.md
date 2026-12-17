@@ -23,9 +23,11 @@
 
 ## Projets mis en avant
 
-| Projet | Description | Stack |
-|---|---|---|
-| [**Site du BDE MMI Troyes**](https://github.com/Matthieumoto/bde-mmi-troyes) | Site officiel du bureau des étudiants MMI : événements, présentation de l'équipe, administration du contenu. Fait à deux avec Titouan | Symfony, Twig, MariaDB, Docker |
+| Projet | Description | Stack | Site |
+|---|---|---|---|
+| [**Site du BDE MMI Troyes**](https://github.com/Matthieumoto/bde-mmi-troyes) | Site officiel du bureau des étudiants MMI : événements, présentation de l'équipe, administration du contenu. Fait à deux avec Titouan | Symfony, Twig, MariaDB, Docker | [bde-mmi-troyes.fr](https://bde-mmi-troyes.fr) |
+| **GymLeague** | Site de conseils musculation, fitness et nutrition basés sur des sources, avec outils gratuits (suivi de progression, simulateur), espace membre et mini-jeu | HTML, CSS, JS, PHP | [gymleague.fr](https://gymleague.fr) |
+| **c-claire.fr** | Site vitrine d'une agente immobilière à Romilly-sur-Seine : biens à vendre, demande d'estimation, blog | PHP, JSON, HTML, CSS | [c-claire.fr](https://c-claire.fr) |
 
 ## Stats GitHub
 
