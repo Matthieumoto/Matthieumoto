@@ -29,6 +29,14 @@
 | [**Site Blog de sport**](https://github.com/Matthieumoto/gymleague-blog) | Site de conseils musculation, fitness et nutrition basés sur des sources, avec outils gratuits (suivi de progression, simulateur), espace membre et mini-jeu | HTML, CSS, JS, PHP | [gymleague.fr](https://gymleague.fr) |
 | [**Site pour un agent immobilier**](https://github.com/Matthieumoto/c-claire.fr) | Site vitrine d'une agente immobilière à Romilly-sur-Seine : biens à vendre, demande d'estimation, blog | PHP, JSON, HTML, CSS | [c-claire.fr](https://c-claire.fr) |
 
+## Certifications
+
+<p>
+  <img src="https://img.shields.io/badge/Google_Cloud-Introduction_to_Generative_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud : Introduction to Generative AI" />
+</p>
+
+- ✅ **Introduction to Generative AI** · Google Cloud (2026) : comprendre ce qu'est l'IA générative, comment fonctionnent les grands modèles de langage et comment les utiliser.
+
 ## Stats GitHub
 
 <p>
