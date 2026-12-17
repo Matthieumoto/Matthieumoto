@@ -17,8 +17,7 @@
 
 ## En ce moment
 
-- Je développe avec [@Titoox](https://github.com/Titoox)
-- J'apprends la sécurité
+- Je développe
 - J'utilise **Claude** et **Claude Code** au quotidien pour coder, automatiser et gagner du temps.
 
 ## Projets mis en avant
