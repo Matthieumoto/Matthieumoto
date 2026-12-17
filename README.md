@@ -1,6 +1,7 @@
 # Salut, moi c'est Matthieu !
 
-**Développement web & motion design**. Étudiant en 2ème année de BUT MMI à l'IUT de Troyes,
+**Développement web & motion design**. Étudiant en 2ème année de BUT MMI à l'IUT de Troyes.
+
 📍 Troyes · 🎓 BUT Métiers du Multimédia et de l'Internet
 
 ## Technos
