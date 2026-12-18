@@ -13,8 +13,7 @@ Troyes · BUT Métiers du Multimédia et de l'Internet
 <p><img src="https://skillicons.dev/icons?i=php,symfony,mysql,docker,linux,git,github,vscode" alt="Back-end et outils" /></p>
 
 **Design, vidéo & 3D**
-<p><img src="https://skillicons.dev/icons?i=ps,ai,ae,pr,blender" alt="Design, vidéo et 3D" /></p>
-<p><img src="https://img.shields.io/badge/Lightroom-001E36?style=for-the-badge&logo=adobelightroom&logoColor=31A8FF" alt="Lightroom" /></p>
+<p><img src="https://skillicons.dev/icons?i=ps,ai,ae,pr" alt="Photoshop, Illustrator, After Effects, Premiere Pro" /> <img src="assets/lightroom.svg" width="48" height="48" alt="Lightroom" /> <img src="https://skillicons.dev/icons?i=blender" alt="Blender" /></p>
 
 **IA**
 <p><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code" /></p>
