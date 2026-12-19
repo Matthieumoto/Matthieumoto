@@ -38,12 +38,14 @@ Troyes · BUT Métiers du Multimédia et de l'Internet
   <img src="https://img.shields.io/badge/OpenAI-Fondations_d'IA-412991?style=for-the-badge" alt="OpenAI : Fondations d'IA" />
   <img src="https://img.shields.io/badge/Claude_Academy-Claude_101-BF8160?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Academy : Claude 101" />
   <img src="https://img.shields.io/badge/Claude_Academy-Claude_Code_101-BF8160?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Academy : Claude Code 101" />
+  <a href="https://certificates.mooc.fi/validate/pya1npjmpw9"><img src="https://img.shields.io/badge/Universit%C3%A9_d'Helsinki-Elements_of_AI-1F2A44?style=for-the-badge" alt="Université d'Helsinki : Elements of AI" /></a>
 </p>
 
 - **Introduction to Generative AI** · Google Cloud (2026) : comprendre ce qu'est l'IA générative, comment fonctionnent les grands modèles de langage et comment les utiliser.
 - **Fondations d'IA** · OpenAI (2026) : les bases de l'intelligence artificielle, du machine learning et de l'IA générative.
 - **Claude 101** · Claude Academy, Anthropic (2026) : bien utiliser Claude au quotidien pour travailler, écrire et coder.
 - **Claude Code 101** · Claude Academy, Anthropic (2026) : coder avec Claude Code dans le terminal, de la lecture du projet jusqu'aux modifications et aux commits.
+- **Elements of AI** · Université d'Helsinki (2026) : introduction à l'intelligence artificielle, réussie avec 90 % de bonnes réponses. [Vérifier le certificat](https://certificates.mooc.fi/validate/pya1npjmpw9)
 
 ## Stats GitHub
 
