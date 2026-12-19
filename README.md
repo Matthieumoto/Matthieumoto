@@ -34,17 +34,17 @@ Troyes · BUT Métiers du Multimédia et de l'Internet
 ## Certifications
 
 <p>
-  <img src="https://img.shields.io/badge/Google_Cloud-Introduction_to_Generative_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud : Introduction to Generative AI" />
+  <a href="https://www.skills.google/public_profiles/119c783a-0733-46c4-a0f1-907d1cd2a073/badges/30407356"><img src="https://img.shields.io/badge/Google_Cloud-Introduction_to_Generative_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud : Introduction to Generative AI" /></a>
   <img src="https://img.shields.io/badge/OpenAI-Fondations_d'IA-412991?style=for-the-badge" alt="OpenAI : Fondations d'IA" />
-  <img src="https://img.shields.io/badge/Claude_Academy-Claude_101-BF8160?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Academy : Claude 101" />
-  <img src="https://img.shields.io/badge/Claude_Academy-Claude_Code_101-BF8160?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Academy : Claude Code 101" />
+  <a href="https://academy.claude.com/verify/893c04f4af00254699a22a5dbdf73f9f"><img src="https://img.shields.io/badge/Claude_Academy-Claude_101-BF8160?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Academy : Claude 101" /></a>
+  <a href="https://academy.claude.com/verify/12ce3e19b9a4b000e999482c035d6b4d"><img src="https://img.shields.io/badge/Claude_Academy-Claude_Code_101-BF8160?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Academy : Claude Code 101" /></a>
   <a href="https://certificates.mooc.fi/validate/pya1npjmpw9"><img src="https://img.shields.io/badge/Universit%C3%A9_d'Helsinki-Elements_of_AI-1F2A44?style=for-the-badge" alt="Université d'Helsinki : Elements of AI" /></a>
 </p>
 
-- **Introduction to Generative AI** · Google Cloud (2026) : comprendre ce qu'est l'IA générative, comment fonctionnent les grands modèles de langage et comment les utiliser.
+- **Introduction to Generative AI** · Google Cloud (2026) : comprendre ce qu'est l'IA générative, comment fonctionnent les grands modèles de langage et comment les utiliser. [Vérifier le certificat](https://www.skills.google/public_profiles/119c783a-0733-46c4-a0f1-907d1cd2a073/badges/30407356)
 - **Fondations d'IA** · OpenAI (2026) : les bases de l'intelligence artificielle, du machine learning et de l'IA générative.
-- **Claude 101** · Claude Academy, Anthropic (2026) : bien utiliser Claude au quotidien pour travailler, écrire et coder.
-- **Claude Code 101** · Claude Academy, Anthropic (2026) : coder avec Claude Code dans le terminal, de la lecture du projet jusqu'aux modifications et aux commits.
+- **Claude 101** · Claude Academy, Anthropic (2026) : bien utiliser Claude au quotidien pour travailler, écrire et coder. [Vérifier le certificat](https://academy.claude.com/verify/893c04f4af00254699a22a5dbdf73f9f)
+- **Claude Code 101** · Claude Academy, Anthropic (2026) : coder avec Claude Code dans le terminal, de la lecture du projet jusqu'aux modifications et aux commits. [Vérifier le certificat](https://academy.claude.com/verify/12ce3e19b9a4b000e999482c035d6b4d)
 - **Elements of AI** · Université d'Helsinki (2026) : introduction à l'intelligence artificielle, réussie avec 90 % de bonnes réponses. [Vérifier le certificat](https://certificates.mooc.fi/validate/pya1npjmpw9)
 
 ## Stats GitHub
